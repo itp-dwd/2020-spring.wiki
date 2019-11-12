@@ -30,6 +30,7 @@
   - focus specifically on rendering & user interaction
   - Forms
   - HTML: how to structure the DOM & semantically address things
+    - Accessibility
   - CSS: layout, using classes and IDs, naming conventions (BEM!), 
   - JavaScript: apply interaction using IDs or appropriate selectors
     - JavaScript array functions - filtering, sorting, mapping
@@ -52,7 +53,7 @@
   - Glitch
   - Heroku
   - Everything goes from github to Glitch or Heroku
-* 
+
 
 
 
@@ -61,6 +62,26 @@
   - webpack!
 - firebase
 - auth: is there an easier way to do auth?
-
+- which ethical or creative application fits in to the week by week
 
 # Logistics
+
+* homework:
+  * how to submit homework: Google form for assignments
+  * sending an email notification to show effort and explain why 
+  * Sunday @ midnight / polish if necessary afterward
+
+classtime:
+* project review/questions
+* occasional discussions when relevant
+* code-a-long
+* assignment preview
+* At least 1 ethical takeaway from each class relevant to the material / mini quiz to check understanding 
+
+
+# todos:
+
+* make a week by week template - make an issue
+  * fill those in
+* define assignments  
+  - make repos and do them!
