@@ -1,5 +1,3 @@
-Via https://roadmap.sh/frontend
-
 ## Front-end Roadmap
 
 Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
@@ -24,6 +22,51 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
         - [ ]  flex box
     - [ ]  Media Queries
     - [ ]  CSS 3
+- [ ]  JavaScript
+    - [ ]  Syntax and Basic Constructs
+        - [ ]  JS Classes
+        - [ ]  Scope
+    - [ ]  JavaScript Array methods
+        - [ ]  Adding/Removing Items:
+            - [ ]  `.push()`, `.pop()`,  `.slice()`, `.splice()`, `.shift()`, `.unshift()`, `.concat()`
+        - [ ]  Searching in arrays:
+            - [ ]  `.indexOf()`, `.lastIndexOf()`
+            - [ ]  `.find()`, `.findIndex()`
+        - [ ]  looping:
+            - [ ]  `.forEach()`
+        - [ ]  Transforming arrays:
+            - [ ]  `.map()`
+            - [ ]  `.sort()`
+            - [ ]  `.reverse()`
+            - [ ]  `.split()`, `.join()`
+            - [ ]  `.filter()`
+            - [ ]  `.reduce()`, `.reduceRight()`
+        - [ ]  Checking:
+            - [ ]  `.some()`
+            - [ ]  `.every()`
+        - [ ]  Others:
+            - [ ]  `.fill()`
+    - [ ]  DOM Manipulation
+    - [ ]  Fetch API / AJAX (XHR)
+    - [ ]  ES6+ and modular Javascript
+    - [ ]  Browser API
+        - [ ]  e.g.:
+            - [ ]  Geolocation
+            - [ ]  Media Capture and Streams
+            - [ ]  LocalStorage, indexedDB
+            - [ ]  Drag and Drop API
+            - [ ]  Fetch API
+            - [ ]  Canvas
+    - [ ]  Additional topics:
+        - [ ]  hoisting
+        - [ ]  event bubbling
+        - [ ]  scope prototype
+        - [ ]  Shadow DOM
+        - [ ]  strict
+        - [ ]  DNS
+        - [ ]  HTTP
+- [ ]  DevTools:
+    - [ ]  Making your way around the browser dev tools for development
 
 ### Step 2: Package Managers
 
