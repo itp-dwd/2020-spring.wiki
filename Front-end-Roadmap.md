@@ -1,0 +1,155 @@
+Via https://roadmap.sh/frontend
+
+## Front-end Roadmap
+
+Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
+
+### Table of Contents
+
+### Step 1: The basics
+
+- [ ]  HTML
+    - [ ]  The DOM and the browser
+    - [ ]  Writing semantic HTML
+    - [ ]  Basic SEO
+    - [ ]  Accessibility
+- [ ]  CSS:
+    - [ ]  The basics
+    - [ ]  Making layouts
+        - [ ]  floats
+        - [ ]  positioning
+        - [ ]  display
+        - [ ]  box model
+        - [ ]  css grid
+        - [ ]  flex box
+    - [ ]  Media Queries
+    - [ ]  CSS 3
+
+### Step 2: Package Managers
+
+- [ ]  Package managers
+    - [ ]  NPM
+    - [ ]  YARN
+
+### Step 3: CSS Pre-processors
+
+- [ ]  SASS
+- [ ]  Others:
+    - [ ]  PostCSS
+    - [ ]  LESS
+
+### Step 4: CSS Frameworks
+
+- [ ]  Bootstrap
+- [ ]  Materialize CSS
+- [ ]  Bulma
+- [ ]  Semantic UI
+- [ ]  Tachyons
+
+### Step 5:  Build Tools
+
+- [ ]  Build Tools:
+    - [ ]  Task Runners
+        - [ ]  npm scripts
+        - [ ]  gulp
+    - [ ]  Module Bundlers
+        - [ ]  Webpack
+        - [ ]  Parcel
+        - [ ]  Rollup
+    - [ ]  Linters and Formatters
+        - [ ]  Prettier
+        - [ ]  EsLint
+        - [ ]  JSHint
+        - [ ]  JSLint
+        - [ ]  StandardJS
+
+### Step 6: Pick a Framework
+
+- [ ]  Popular Frameworks:
+    - [ ]  React.js
+        - [ ]  Redux (react hooks & context API)
+        - [ ]  Mobx
+    - [ ]  VueJS
+        - [ ]  VueX
+    - [ ]  Angular
+        - [ ]  RxJS
+        - [ ]  ngrx
+
+### Step 7: CSS in JS
+
+- [ ]  Styled components
+- [ ]  CSS Modules
+- [ ]  Emotion
+- [ ]  Radium
+- [ ]  Glamorous
+
+### Step 8: Testing your apps
+
+- [ ]  Frameworks:
+    - [ ]  Jest
+    - [ ]  Enzyme
+    - [ ]  Cypress
+- [ ]  Types:
+    - [ ]  Unit
+    - [ ]  Integration
+    - [ ]  Functional
+- [ ]  Libraries:
+    - [ ]  Mocha
+    - [ ]  Chai
+    - [ ]  Ava
+    - [ ]  Karma
+    - [ ]  Jasmine
+    - [ ]  Protractor
+
+### Step 9: Progressive Web Apps
+
+- [ ]  Web APIs:
+    - [ ]  Storage
+    - [ ]  Web sockets
+    - [ ]  Service Workers
+    - [ ]  Location
+    - [ ]  Notifications
+    - [ ]  Device Orientation
+    - [ ]  Payments
+    - [ ]  Credentials
+- [ ]  Performance:
+    - [ ]  PRPL Pattern
+    - [ ]  RAIL Model
+    - [ ]  Performance Metrics
+    - [ ]  Usling Light House
+    - [ ]  Using Dev Tools
+
+### Step 10: Type Checkers:
+
+- [ ]  TypeScript
+- [ ]  Flow
+
+### Step 11: Server Side Rendering
+
+- [ ]  React.js:
+    - [ ]  Next.js
+    - [ ]  After.js
+- [ ]  Angular:
+    - [ ]  Universial
+- [ ]  Vue.js:
+    - [ ]  Nuxt.js
+
+### Step 12: Static Site Generators
+
+- [ ]  Gatsby.js
+- [ ]  Jekyll
+
+### Step 13: Desktop Applications
+
+- [ ]  Electron
+- [ ]  Proton Native
+- [ ]  Carlo
+
+### Step 14: Mobile Applications
+
+- [ ]  React Native
+- [ ]  NativeScript
+
+### Step 15: Web Assembly (WASM)
+
+- [ ]  Super fast computation in the browser
