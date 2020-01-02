@@ -22,9 +22,12 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
         - [ ]  flex box
     - [ ]  Media Queries
     - [ ]  CSS 3
+        - [ ]  animations
+        - [ ]  transforms
+        - [ ]  keyframes
 - [ ]  JavaScript
     - [ ]  Syntax and Basic Constructs
-        - [ ]  JS Classes
+        - [ ]  Object oriented Programming with Javascript, JS Classes
         - [ ]  Scope
     - [ ]  JavaScript Array methods
         - [ ]  Adding/Removing Items:
@@ -47,7 +50,10 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
         - [ ]  Others:
             - [ ]  `.fill()`
     - [ ]  DOM Manipulation
-    - [ ]  Fetch API / AJAX (XHR)
+    - [ ]  Async foundations: Fetch API / AJAX (XHR)
+        - [ ]  callbacks and the event loop
+        - [ ]  AJAX, XHR, Fetch
+        - [ ]  Axios
     - [ ]  ES6+ and modular Javascript
     - [ ]  Browser API
         - [ ]  e.g.:
@@ -57,6 +63,11 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
             - [ ]  Drag and Drop API
             - [ ]  Fetch API
             - [ ]  Canvas
+    - [ ]  Closure and `this`:
+        - [ ]  Using `this` , `arrow function =>` and scope
+        - [ ]  `.call()`
+        - [ ]  `.bind()`
+        - [ ]  `.apply()`
     - [ ]  Additional topics:
         - [ ]  hoisting
         - [ ]  event bubbling
@@ -65,6 +76,9 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
         - [ ]  strict
         - [ ]  DNS
         - [ ]  HTTP
+        - [ ]  Rest and spread operators `for...of` loops
+        - [ ]  Object destructuring, array destructuring
+        - [ ]  Maps, Sets
 - [ ]  DevTools:
     - [ ]  Making your way around the browser dev tools for development
 
@@ -88,6 +102,16 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
 - [ ]  Bulma
 - [ ]  Semantic UI
 - [ ]  Tachyons
+
+### Step X: Rendering and Drawing Libraries
+
+- [ ]  It's handy to have a few libraries on hand for when you need to do visualizations or rendering. Some handy ones include:
+    - [ ]  Canvas:
+        - [ ]  p5.js ❤️
+        - [ ]  paper.js
+    - [ ]  SVG:
+        - [ ]  d3.js
+        - [ ]  Snap SVG: [http://snapsvg.io/](http://snapsvg.io/)
 
 ### Step 5:  Build Tools
 
