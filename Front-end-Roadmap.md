@@ -8,6 +8,10 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
 
 - [ ]  HTML
     - [ ]  The DOM and the browser
+        - [ ]  The HTML Boilerplate: [https://www.taniarascia.com/basic-html5-file/](https://www.taniarascia.com/basic-html5-file/)
+        - [ ]  The DOM:
+            - [ ]  The DOM: [https://www.taniarascia.com/introduction-to-the-dom/](https://www.taniarascia.com/introduction-to-the-dom/)
+            - [ ]  The DOM Tree: [https://www.taniarascia.com/understanding-the-dom-tree-and-nodes/](https://www.taniarascia.com/understanding-the-dom-tree-and-nodes/)
     - [ ]  Writing semantic HTML
     - [ ]  Basic SEO
     - [ ]  Accessibility
@@ -20,7 +24,8 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
         - [ ]  box model
         - [ ]  css grid
         - [ ]  flex box
-    - [ ]  Media Queries
+    - [ ]  Media Queries and Responsive Design
+        - [ ]  See: [https://www.taniarascia.com/you-dont-need-a-framework/](https://www.taniarascia.com/you-dont-need-a-framework/)
     - [ ]  CSS 3
         - [ ]  animations
         - [ ]  transforms
@@ -28,6 +33,7 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
 - [ ]  JavaScript
     - [ ]  Syntax and Basic Constructs
         - [ ]  Object oriented Programming with Javascript, JS Classes
+            - [ ]  Classes: [https://www.taniarascia.com/understanding-classes-in-javascript/](https://www.taniarascia.com/understanding-classes-in-javascript/)
         - [ ]  Scope
     - [ ]  JavaScript Array methods
         - [ ]  Adding/Removing Items:
@@ -50,16 +56,23 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
         - [ ]  Others:
             - [ ]  `.fill()`
     - [ ]  DOM Manipulation
+        - [ ]  Accessing Elements in the DOM: [https://www.taniarascia.com/how-to-access-elements-in-the-dom/](https://www.taniarascia.com/how-to-access-elements-in-the-dom/)
+        - [ ]  Traversing the DOM: [https://www.taniarascia.com/how-to-traverse-the-dom/](https://www.taniarascia.com/how-to-traverse-the-dom/)
+        - [ ]  Making Changes to the DOM: [https://www.taniarascia.com/how-to-make-changes-to-the-dom/](https://www.taniarascia.com/how-to-make-changes-to-the-dom/)
     - [ ]  Async foundations: Fetch API / AJAX (XHR)
         - [ ]  callbacks and the event loop
+            - [ ]  Events: [https://www.taniarascia.com/understanding-events-in-javascript/](https://www.taniarascia.com/understanding-events-in-javascript/)
         - [ ]  AJAX, XHR, Fetch
         - [ ]  Axios
+        - [ ]  Promises & Async/Await:
+            - [ ]  `Promise.all`: [https://www.taniarascia.com/promise-all-with-async-await/](https://www.taniarascia.com/promise-all-with-async-await/)
     - [ ]  ES6+ and modular Javascript
     - [ ]  Browser API
         - [ ]  e.g.:
             - [ ]  Geolocation
             - [ ]  Media Capture and Streams
             - [ ]  LocalStorage, indexedDB
+                - [ ]  LocalStorage: [https://www.taniarascia.com/how-to-use-local-storage-with-javascript/](https://www.taniarascia.com/how-to-use-local-storage-with-javascript/)
             - [ ]  Drag and Drop API
             - [ ]  Fetch API
             - [ ]  Canvas
@@ -68,6 +81,7 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
         - [ ]  `.call()`
         - [ ]  `.bind()`
         - [ ]  `.apply()`
+        - [ ]  see: [https://www.taniarascia.com/this-bind-call-apply-javascript/](https://www.taniarascia.com/this-bind-call-apply-javascript/)
     - [ ]  Additional topics:
         - [ ]  hoisting
         - [ ]  event bubbling
@@ -90,7 +104,8 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
 
 ### Step 3: CSS Pre-processors
 
-- [ ]  SASS
+- [ ]  SASS:
+    - [ ]  See: [https://www.taniarascia.com/learn-sass-now/](https://www.taniarascia.com/learn-sass-now/)
 - [ ]  Others:
     - [ ]  PostCSS
     - [ ]  LESS
@@ -98,6 +113,7 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
 ### Step 4: CSS Frameworks
 
 - [ ]  Bootstrap
+    - [ ]  See: [https://www.taniarascia.com/what-is-bootstrap-and-how-do-i-use-it/](https://www.taniarascia.com/what-is-bootstrap-and-how-do-i-use-it/)
 - [ ]  Materialize CSS
 - [ ]  Bulma
 - [ ]  Semantic UI
@@ -149,6 +165,19 @@ Made from: [https://roadmap.sh/frontend](https://roadmap.sh/frontend)
 - [ ]  Emotion
 - [ ]  Radium
 - [ ]  Glamorous
+
+### Step X: JavaScript Patterns
+
+It is helpful to have a general understanding of JavaScript patterns so you can understand what various web frameworks are doing and so you can roll your own lightweight solutions for smaller projects if necessary.
+
+- [ ]  MVC
+    - [ ]  See: [https://www.taniarascia.com/javascript-mvc-todo-app/](https://www.taniarascia.com/javascript-mvc-todo-app/)
+- [ ]  Pub-Sub:
+    - [ ]  See: [https://github.com/joeyklee/pubsub-boilerplate](https://github.com/joeyklee/pubsub-boilerplate)
+    - [ ]  See: [https://www.npmjs.com/package/pubsub-js](https://www.npmjs.com/package/pubsub-js)
+    - [ ]  See: [https://hackernoon.com/observer-vs-pub-sub-pattern-50d3b27f838c](https://hackernoon.com/observer-vs-pub-sub-pattern-50d3b27f838c)
+- [ ]  MVVM
+- [ ]  Store Patterns
 
 ### Step 8: Testing your apps
 
