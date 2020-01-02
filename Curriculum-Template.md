@@ -18,6 +18,16 @@ This can be easily answered by completing these example sentences:
 ## Topics
 This section can have many subheaders (h3's). This should list all of the topic areas, (e.g. Git, Using the command line), with links to guides and references. 
 
+### What we are not covering
+
+NOTE: ...
+
+Topics we are not covering, but are of importance:
+* ...
+* ...
+* ...
+
+
 ## Pacing / Duration
 Number of total hours the class session will take. Please try to take into account transition time between instruction and hands on exercises if any prep is necessary.
 
