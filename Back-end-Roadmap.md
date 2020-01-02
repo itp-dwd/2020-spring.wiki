@@ -1,59 +1,166 @@
 Made from [https://roadmap.sh/backend](https://roadmap.sh/backend)
 
+NOTE: while parts of this roadmap make hints to other server side languages, most of this is geared towards Node.js as the language and environment of choice. 
+
 ### Step 1: The Basics - Pick a language
 
-- [ ]  Scripting Languages
-    - [ ]  Node.js / Typescript
-    - [ ]  Python
-    - [ ]  Ruby
-    - [ ]  PHP
-- [ ]  Functional Languages
-    - [ ]  Elixir
-    - [ ]  Scala
-    - [ ]  Erlang
-    - [ ]  Clojure
-    - [ ]  Haskell
-- [ ]  Other Options
-    - [ ]  Java
-    - [ ]  .net
-    - [ ]  GO
-    - [ ]  RUST
+- [ ]  Recommended:
+    - [ ]  Node.js
+- [ ]  Possibilities:
+    - [ ]  Scripting Languages
+        - [ ]  Node.js / Typescript
+        - [ ]  Python
+        - [ ]  Ruby
+        - [ ]  PHP
+    - [ ]  Functional Languages
+        - [ ]  Elixir
+        - [ ]  Scala
+        - [ ]  Erlang
+        - [ ]  Clojure
+        - [ ]  Haskell
+    - [ ]  Other Options
+        - [ ]  Java
+        - [ ]  .net
+        - [ ]  GO
+        - [ ]  RUST
 
-### Step 2: Practice using your language of choice
+### Step X: Practice using your language of choice
 
-- [ ]  Make some commandline scripts that:
-    - [ ]  fetch data from the web
+- [ ]  Some ideas that can help you get comfy. Make some command-line scripts that:
+    - [ ]  fetch data from the web using things like CURL or Isomorphic fetch or Axios
     - [ ]  gives you your directory structure in JSON
     - [ ]  resizes images
-    - [ ]  anything!
+    - [ ]  calculates the addition of two numbers
+    - [ ]  basic I/O handling
+    - [ ]  Anything your heart desires!
 
-### Step 3: Learn A Package Manager
+### Step X: Learn A Package Manager
 
-- [ ]  Nodejs
-    - [ ]  NPM
-    - [ ]  YARN
-- [ ]  PHP
-    - [ ]  composer
-- [ ]  Python
-    - [ ]  pip
-- [ ]  Ruby:
-    - [ ]  gems
+- [ ]  Recommended:
+    - [ ]  Nodejs
+        - [ ]  NPM
+        - [ ]  YARN
+- [ ]  Others:
+    - [ ]  PHP
+        - [ ]  composer
+    - [ ]  Python
+        - [ ]  pip
+    - [ ]  Ruby:
+        - [ ]  gems
 
-### Step 4: Standards and Best Practices
+### Step X: Standards and Best Practices
 
-- [ ]  Node.js
-    - [ ]  module pattern
-- [ ]  PHP
-    - [ ]  PHP-FIG
-    - [ ]  PSRs
+- [ ]  Recommended:
+    - [ ]  Node.js
+        - [ ]  module pattern
+        - [ ]  Singletons
+        - [ ]  Observers
+        - [ ]  Factories
+        - [ ]  Dependency Injection
+        - [ ]  Middlewares / pipelines
+        - [ ]  Streams
+        - [ ]  error first callbacks
+        - [ ]  setting environment variables in `.env` and defining `production` variables vs. `development` variables
+        - [ ]  So much more!
+        - [ ]  other tips:
+            - [ ]  [https://blog.risingstack.com/node-js-best-practices/](https://blog.risingstack.com/node-js-best-practices/)
+            - [ ]  [https://blog.risingstack.com/10-best-practices-for-writing-node-js-rest-apis/](https://blog.risingstack.com/10-best-practices-for-writing-node-js-rest-apis/)
+            - [ ]  [https://blog.logrocket.com/design-patterns-in-node-js/](https://blog.logrocket.com/design-patterns-in-node-js/)
+- [ ]  Others:
+    - [ ]  PHP
+        - [ ]  PHP-FIG
+        - [ ]  PSRs
 
-### Step 5: Make and distribute some package/library & Contribute to open source
+### Step X: Learn a Framework
 
-- [ ]  Learn by building
+- [ ]  Recommended:
+    - [ ]  Node.js
+        - [ ]  Express.js
+        - [ ]  Others:
+            - [ ]  Hapi.js
+- [ ]  Others:
+    - [ ]  PHP:
+        - [ ]  Laravel
+        - [ ]  Symfony
+        - [ ]  Slim
+        - [ ]  Lumen
 
-### Step 6: Learn about testing:
+### Step X: Communication Protocols:
 
-- [ ]  Languages:
+- [ ]  Recommended:
+    - [ ]  Node.js:
+        - [ ]  AJAX:
+            - [ ]  isomorphic fetch or Axios
+        - [ ]  Web Sockets
+            - [ ]  Socket.io
+        - [ ]  WebRTC
+        - [ ]  Node Streams
+- [ ]  Others:
+    - [ ]  n/a
+
+### Step X: Creating RESTful APIs
+
+- [ ]  Understand REST and learn how to make RESTful APIs
+- [ ]  References:
+    - [ ]  [https://restfulapi.net/](https://restfulapi.net/)
+    - [ ]  [https://restapitutorial.com/](https://restapitutorial.com/)
+
+### Step X: Static File Serving & Uploads
+
+- [ ]  Static file handling
+- [ ]  References:
+    - [ ]  [https://nodejs.org/en/knowledge/HTTP/servers/how-to-serve-static-files/](https://nodejs.org/en/knowledge/HTTP/servers/how-to-serve-static-files/)
+
+### Step X: View Engines
+
+- [ ]  While frameworks like React.js are now used for this kind of thing, it is still handy to have a feeling for how some node.js/express.js view engines for working with server-side rendering. You might consider:
+    - [ ]  EJS
+    - [ ]  mustache.js
+    - [ ]  express-handlebars.js
+- [ ]  References:
+    - [ ]  [https://gist.github.com/smebberson/1513308](https://gist.github.com/smebberson/1513308)
+
+### Step X: "Simple" Databases
+
+- [ ]  Recommended:
+    - [ ]  SQL style:
+        - [ ]  SQLite
+    - [ ]  NoSQL style:
+        - [ ]  NeDB
+
+### Step X: NoSQL Databases
+
+- [ ]  Recommended:
+    - [ ]  MongoDB
+- [ ]  Others:
+    - [ ]  RethinkDB
+    - [ ]  Cassandra
+    - [ ]  Couchbase
+
+### Step X: Relational Databases
+
+- [ ]  Recommended:
+    - [ ]  MariaDB
+    - [ ]  MySQL
+    - [ ]  PostgreSQL
+        - [ ]  postgis - powerful GIS capabilities
+- [ ]  Others:
+    - [ ]  MSSQL
+
+### Step 13: Authentication/Authorization Methods
+
+- [ ]  Recommended:
+    - [ ]  basic Authentication
+    - [ ]  Token Authentication
+    - [ ]  JWT
+    - [ ]  cookies
+- [ ]  Others:
+    - [ ]  OAuth
+    - [ ]  OpenID
+
+### Step X: Learn about testing:
+
+- [ ]  Recommended:
     - [ ]  Nodejs
         - [ ]  Mocha
         - [ ]  Chai
@@ -61,18 +168,11 @@ Made from [https://roadmap.sh/backend](https://roadmap.sh/backend)
         - [ ]  Mockery
         - [ ]  Ava
         - [ ]  Jasmine
-- [ ]  Types:
-    - [ ]  Unit
-    - [ ]  Integration
+    - [ ]  Types:
+        - [ ]  Unit
+        - [ ]  Integration
 
-### Step 7: Relational Databases
-
-- [ ]  MariaDB
-- [ ]  MySQL
-- [ ]  PostgreSQL
-- [ ]  MSSQL
-
-### Step 8: Practice
+### Step X: Practice - make a full stack application
 
 - [ ]  Create a simple application that includes:
     - [ ]  Registration
@@ -81,72 +181,40 @@ Made from [https://roadmap.sh/backend](https://roadmap.sh/backend)
 - [ ]  Ideas:
     - [ ]  A blogging platform where anyone can register and get a public profile page, create, update, and delete posts and public page will show the posts created by them.
 
-### Step 9: Learn a Framework
+### Step X: Practice - Make and distribute some package/library & Contribute to open source
 
-- [ ]  Node.js
-    - [ ]  Express.js
-    - [ ]  Hapi.js
-- [ ]  PHP:
-    - [ ]  Laravel
-    - [ ]  Symfony
-    - [ ]  Slim
-    - [ ]  Lumen
+- [ ]  Learn by building
 
-### Step 10: NoSQL Databases
+## Additional Topics:
 
-- [ ]  Mongodb
-- [ ]  NEDB (not for production)
-- [ ]  RethinkDB
-- [ ]  Cassandra
-- [ ]  Couchbase
-
-### Step 11: Caching
+### Step X: Caching
 
 - [ ]  Caching:
     - [ ]  Redis
     - [ ]  Memcached
 
-### Step 12: Creating RESTful APIs
-
-- [ ]  Understand REST and learn how to make RESTful APIs
-
-### Step 13: Authentication/Authorization Methods
-
-- [ ]  OAuth
-- [ ]  basic Authentication
-- [ ]  Token Authentication
-- [ ]  JWT
-- [ ]  OpenID
-
-### Step 14: Message Brokers
+### Step X: Message Brokers
 
 - [ ]  RabbitMQ
 - [ ]  Kafka
 
-### Step 15: Search Engine
+### Step X: Search Engine
 
 - [ ]  Elastic Search
 - [ ]  Solr
 - [ ]  Sphinx
 
-### Step 15: Docker
+### Step X: Docker
 
 - [ ]  Learn docker containerization for deployments
 
-### Step 16: Knowledge of Web Servers
+### Step X: Knowledge of Web Servers
 
 - [ ]  Apache
 - [ ]  NGINX
 - [ ]  Caddy
 - [ ]  MS IIS
 
-### Step 17: Web Sockets
+### Step X: Learn GraphQL & Graph Databases
 
-- [ ]  Web sockets
-    - [ ]  Socket.io
-
-### Step 18: Learn GraphQL
-
-- [ ]  Fancy new query language
-
-### Step 19: Look into Graph Databases
+- [ ]  Fancy new query language and graph style databases
