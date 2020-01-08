@@ -1,5 +1,8 @@
 # Week Title
 
+## Exercises To Do Before Class
+What materials (readings, tasks, exercises) should students complete before class to be prepared for the lesson.
+
 ## Essential Questions
 Questions that lead to meaningful exploration of CS concepts and practices. Examples:
 - How can programming represent your ideas and beliefs?
@@ -38,9 +41,6 @@ Number of total hours the class session will take. Please try to take into accou
 
 ## Materials Needed
 What hardware, software, or other materials will students or teachers need for lessons.
-
-### Exercises To Do Before Class
-What materials (readings, tasks, exercises) should students complete before class to be prepared for the lesson.
 
 ### Vocabulary (example)
 * Program: A procedure, or set of instructions, that performs a specific task when executed by a computer. 
