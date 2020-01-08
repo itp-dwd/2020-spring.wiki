@@ -23,6 +23,8 @@ NOTE: while parts of this roadmap make hints to other server side languages, mos
         - [ ]  .net
         - [ ]  GO
         - [ ]  RUST
+        - [ ] C, C++
+        - [ ] C#
 
 ### Step X: Practice using your language of choice
 
