@@ -39,3 +39,6 @@ You're welcome to bring slides or links to share. Otherwise, Cassie and I will f
 * how your career has evolved,
 * whatever comes to mind!
 
+
+Thank you very much for your time and consideration!
+- Cassie + Joey
