@@ -30,10 +30,12 @@ Many thanks for your willingness and interest to come speak to our students. We'
 We are allocating **30min** for our guest speakers to come chat with the class. While we'd love to have you come and join the class for longer, we're trying our best to keep our visits short and sweet.
 
 You're welcome to bring slides or links to share. Otherwise, Cassie and I will facilitate Q&A with the students about:
+* what you do,
 * your experiences working in web development, 
 * any knowledge or feedback you might be able to share with students looking to work professionally as a web developer, 
 * any knowledge or feedback on different organizations and what it might look like to work there
 * anything you wish you'd known in approaching your field
-* anything you're working on 
+* anything you're working on,
+* how your career has evolved,
 * whatever comes to mind!
 
