@@ -3,7 +3,7 @@ Dear Guest Speaker to ITP's Dynamic Web Development Course,
 Many thanks for your willingness and interest to come speak to our students. We're thrilled to have you share your experiences and wisdom with the class!
 
 ## TL;DR
-* Duration: 30min
+* Duration: 30min. Class runs from 6:30pm - 9:00pm // we will coordinate a time that works best for your schedule.
 * Location: 
    - Address: NYU ITP, 370 Jay St; 4th Floor, Brooklyn, NY 11201
    - [Google Maps Link](https://goo.gl/maps/xRgbgHcKLfYMKv3p9)
