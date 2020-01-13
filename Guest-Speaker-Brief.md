@@ -7,7 +7,7 @@ Many thanks for your willingness and interest to come speak to our students. We'
 * Location: 
    - Address: NYU ITP, 370 Jay St; 4th Floor, Brooklyn, NY 11201
    - [Google Maps Link](https://goo.gl/maps/xRgbgHcKLfYMKv3p9)
-* Setup: This is a low-pressure, informal engagement. How you decide to structure your visit is up to you, but Cassie and I will facilitate as needed.
+* Setup: This is a low-pressure, informal engagement. How you decide to structure your visit is up to you, but Cassie and I will facilitate as needed. There is a laptop in the classroom if you don't want to bring a computer, or you can plug in your own computer to the projector/TV.
 
 
 ## Info:
