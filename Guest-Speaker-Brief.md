@@ -27,7 +27,7 @@ Many thanks for your willingness and interest to come speak to our students. We'
 
 ### Your visit
 
-We are allocating **30min** for our guest speakers to come chat with the class. While we'd love to have you come and join the class for longer, we're trying our best to keep our visits short and sweet.
+We are allocating **30min** total for our guest speakers to come chat with the class. While we'd love to have you come and join the class for longer, we're trying our best to keep our visits short and sweet. We suggest preparing a 10-15 minute presentation about your work, leaving ~15 minutes for discussion and questions.
 
 You're welcome to bring slides or links to share. Otherwise, Cassie and I will facilitate Q&A with the students about:
 * what you do,
