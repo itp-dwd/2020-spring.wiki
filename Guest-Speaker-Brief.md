@@ -1,0 +1,40 @@
+Dear Guest Speaker to ITP's Dynamic Web Development Course,
+
+Many thanks for your willingness and interest to come speak to our students. We're thrilled to have you share your experiences and wisdom with the class!
+
+## TL;DR
+* Duration: 30min
+* Location: 
+   - Address: NYU ITP, 370 Jay St; 4th Floor, Brooklyn, NY 11201
+   - [Google Maps Link](https://goo.gl/maps/xRgbgHcKLfYMKv3p9)
+* Setup: This is a low-pressure, informal engagement. How you decide to structure your visit is up to you.
+
+
+## Info:
+
+### Availabilities
+
+| Week | Class Date | Topic of the week | Speaker |
+| :----         |  ----  | ---- | ---- |
+| WEEK 01 |  JAN 27   | Web foundations      |   ⛔️   |
+| WEEK 02 |  FEB 03   | Front-end Foundations      |   ☑️ `available`   |
+| WEEK 03 |  FEB 10   | Back-end Foundations      |   ☑️ `available`   |
+| WEEK 04 |  FEB 24   | Databases & Deployment  |   ✅ Yuraima Estevez  |
+| WEEK 05 |  MAR 02   | Synthesis 1      |   ☑️ `available`   |
+| WEEK 06 |  MAR 09   | Synthesis 2      |   ☑️ `available`   |
+| WEEK 07 |  MAR 23   | Final Class    |   ☑️ `available`   |
+
+
+### Your visit
+
+We are allocating **30min** for our guest speakers to come chat with the class. While we'd love to have you come and join the class for longer, we're trying our best to keep our visits short and sweet.
+
+You're welcome to bring slides or links to share. Otherwise, Cassie and I will facilitate Q&A with the students about:
+* your experiences working in web development, 
+* any knowledge or feedback you might be able to share with students looking to work professionally as a web developer, 
+* any knowledge or feedback on different organizations and what it might look like to work there
+* anything you wish you'd known 
+* anything you're working on 
+
+### Topics
+
