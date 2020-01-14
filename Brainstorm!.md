@@ -1,3 +1,44 @@
+## Updated Jan 14, 2019
+
+## Week 1: foundations
+* Setup
+    * Git ==> TBD Github Desktop
+    * Glitch
+    * CLI exercises
+* HTML/CSS/JavaScript:
+    * Introduce basics of each
+* Assignment: Cool net art ==> on GitHub ==>  on glitch
+
+## Week 2: Front End Layouts
+* How to translate a layout/design into HTML and css
+* This week is deep-ish dive into CSS layouts and styling, DOM hierarchy and structure.
+* Assignment: Swiss Poster adding in a dynamic elements
+
+## Week 3: Front end applications
+* Using javascript and connecting to APIs
+* Using reactive UI to render HTML
+
+## Week 4: Making your own API w/ Node and Express
+* Making your own API w/ Node and Express
+* Creating a static server
+* Creating a REST API w/ CRUD
+* Using data 
+* API documentation
+* curl and postman
+* basic neb
+
+## Week 5: Persisting Data & Databases
+* writing to files
+
+## Week 6: cool stuff week
+* Auth
+* Web scraping
+
+
+
+
+
+
 # Learning outcomes / proficiencies
 
 * Knowing Git 
