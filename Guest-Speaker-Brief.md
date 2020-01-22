@@ -22,7 +22,7 @@ Many thanks for your willingness and interest to come speak to our students. We'
 | WEEK 04 |  FEB 24   | Databases & Deployment  |   ✅ [Yuraima Estevez](https://www.yuraima.com/about/)  |
 | WEEK 05 |  MAR 02   | Synthesis 1      |   ☑️ `available`   |
 | WEEK 06 |  MAR 09   | Synthesis 2      |   ☑️ `available`   |
-| WEEK 07 |  MAR 23   | Final Class    |   ☑️ `available`   |
+| WEEK 07 |  MAR 23   | Final Class    |   ⛔️   |
 
 
 ### Your visit
