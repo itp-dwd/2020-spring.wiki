@@ -83,3 +83,10 @@ If I were to do this again, I would
    - what is git and how it works
    - the workflow / unidirectional workflow / git as a source of truth
    - HTML syntax and vocabulary
+***
+* I think that the studio was successful, it seemed like everyone was working together and answering each other's questions to get the whole thing to work. 
+* I don't think I spend enough time on git and command line, I glossed over a lot of the commands. Luckily we'll use these tools every class so there will be tons of time to ask more questions. That being said, I don't think it's important to fully understand these tools upfront, so I would have liked to spend a little more time thinking about what the essential things to know about these tools are. 
+* I had a hard time remembering where information was. Like I was trying to find a image that explained git commits, and it was in the week 1 document, but not the slides or the git guide. In the future, I think we should just make sure the slides match what's in the week documents. 
+* We're trusting them to learn a lot of stuff on their own in this class. Just something to keep in mind!
+* I also didn't get to talk about HTML or CSS at all, so I'm super curious to see what their projects end up looking like. 
+* We got into a fun meta discussion about using software to make software, and about how certain software tools only have a command line interface.
