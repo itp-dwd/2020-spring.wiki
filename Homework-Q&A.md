@@ -7,13 +7,14 @@
   - Needs clarification: Did you add your SSH keys to Github? There's 3 steps: [1. Generating the SSH keys](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent), [2. Adding the SSH keys to Github](https://help.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account) and last, [3. Adding the remote URL of your github repo to your local repository](https://help.github.com/en/github/using-git/adding-a-remote)
 
 ##  Q: **Since I also take UX/UI class I was wondering how Sketch designers deal with CSS? Do they have to keep something related to it in mind while prototyping?**
-  - A: There are many different philosophies on the coupling between design and development. In some ways, it can be good for design and development to be separate so that web designers can think up wonderful layouts, styles, and interactions without constraints and let their imaginations push forward aesthetic possibilities. On the other hand it is also really important to be able to realistically translate designs into a layout in development.  
+  - A: There are many different philosophies on the coupling between design and development. In some ways, it can be good for design and development to be separate so that web designers can think up wonderful layouts, styles, and interactions without constraints and let their imaginations push forward aesthetic possibilities. On the other hand it is also really important to be able to realistically translate designs into a layout in development. There are plug-ins to sketch that will translate your designs to CSS rules and vice versa(e.g. https://github.com/JohnCoates/CSSketch) but there are no hard and fast rules or solutions. Depending on where you work, sometimes you'll get designs landing on your desk and your job is to translate them to code. In other environments you'll be intimately involved with the design specifications. As your skills mature, you'll be able to get designs and translate them to code fluidly but this takes practice and experience! So practice practice practice! 
 
 ## Q: **I've deleted so many versions of the READMe.md file and can't figure out how to push it into gitHub locally!!!! HALP!**
-  - A: 
+  - A: When you send something to github you are doign `git push` if you are trying to sync you local repository with your remote github repo, you are going to do `git pull`. 
 
 ## Q: **I had a question about how to use offsets on the animations with grid elements. For example, if I made a class with an animation which changes position between time 0% and time 100%, I want to control the offset for the start of the animation with the ID property of the same DIV in the grid.**
-  - A:
+  - Needs clarification: Are we talking about an element in CSS grid (i.e. the layout functionality) or your self-defined grid? 
+  - You should only have ONE unique ID per page. If you have multiple elements with the same ID, then the element that was last named with that ID will be the one selected. 
 
 ## Q: **Will localhost still be necessary if I already finished the development process? What will happen if I don't do localhost before I enter git command lines. Because I have to stop terminal or open a new ternimal window to enter git command lines.**
   - A: 
