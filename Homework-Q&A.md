@@ -24,8 +24,33 @@
   | local web server    | terminal window #1: `python -m SimpleHTTPServer`  | creates a local web server to emulate what it would be like for a web server to serve up your files   | You can develop locally and see you changes at: `localhost:8000` |
   | version control with git   |  terminal window #2: `git add .`, `git commit -m "updates file"`  | tracks files in a version control system specific to your project. Every single new project you make will be a seperate git repository  | use git as a way to version control your projects and aids in devOps processes like deployments to servers etc. |
 
-## Q: **I'd really like to go over the process for developing the website and SSH keys again. I struggled more with setting up the site than I did with creating the content. Also, how can I make the background color for my <ul> to encompass the bullet points.**
-  - A: 
+## Q: **I'd really like to go over the process for developing the website and SSH keys again. I struggled more with setting up the site than I did with creating the content.**
+  - A: You'll find that this is actually a common experience and one that even experienced developers struggle with which is that: DevOps -- the development operations -- which includes deploying, local development processes, etc can be hard and confusing and actually take up more time and creates more problems than actually building your work. This is why there are specifically DevOps engineers who work on these types of things! However, this is not an excuse from the fact that you'll need to develop the base level skills to be able to navigate these needs on your own while as you mature as a developer. 
+  - Please see: [the answer to this question above](#q-%22i-definitely-generated-ssh-key-but-still-had-to-use-github-desktop-to-push-the-changes-to-my-existing-repository-that-makes-me-think-i-still-dont-get-the-procedure-git-add---git-commit--m--right-more-precisely-i-feel-a-little-lost-when-i-start-thinking-what-is-doing-what-at-the-certain-point--terminal-editor-github-could-we-talk-through-the-ideal-process-of-developing-page-one-more-time-in-class)
+
+## Q: Also, how can I make the background color for my `<ul>` to encompass the bullet points.
+
+  - A: Adding list items to a any list whether it is an ordered list (`<ol></ol>`) or unordered list (`<ul></ul>`) looks like this:
+
+HTML:
+```html
+<ul>
+ <li>item 1<li>
+ <li>item 2<li>
+</ul>
+```
+
+To change the background of that block you'd do:
+
+CSS
+```css
+ul{
+  background-color: tomato;
+}
+```
+
+Notice how the unordered list becomes the **parent** of the list items and therefore the background will be shared across all the list items.
+
 
 ## Q: **I get the sense that there are lots of things to explore (especially in CSS) that I haven't even glanced at because I haven't thought of them as options. Are there any good resources anyone could recommend to challenge me to do things in HTML/CSS that would lead me figure it out on my own?**
   - A: 
