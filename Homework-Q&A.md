@@ -24,7 +24,7 @@
 	- A: 
 * Q: Why when I add sound successfully in the local host, but not playing the sound in glitch?
 	- A: 
-* Q: After clicking an answer, the next question appears in the middle of the screen. I could do this by adding <a name="question3"></a><br /><br /><br /><br /><br /> before the actual question in order to place it in the middle. Although this worked, I wonder if there is a better way to make the question(anchor) appear in the middle.
+* Q: After clicking an answer, the next question appears in the middle of the screen. I could do this by adding `<a name="question3"></a><br /><br /><br /><br /><br />` before the actual question in order to place it in the middle. Although this worked, I wonder if there is a better way to make the question(anchor) appear in the middle.
 	- A: 
 * Q: I want to know more about how engineers' work flow about design the website, how do they deal with different components in the same layer?
-	- A: 
+	- A: Need for clarification: If we're talking about how a *developer* would structure HTML to effectively apply CSS so that elements in the same block are placed according to a defined grid, this is one question. If we're talking about how a *designer* would handle components of a web *design* file this is another question. I think you're referring to the former question (how to effectively layout a page) ==> we will get to this, this week (week 2)!
