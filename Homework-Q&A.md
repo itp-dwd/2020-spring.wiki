@@ -3,10 +3,11 @@
 # From Assignment #1
 
 ## Q: **"I definitely generated ssh key but still had to use GitHub Desktop to push the changes to my existing repository. That makes me think I still don’t get the procedure ‘git add . — git commit  -m '  right. More precisely, I feel a little lost when I start thinking what is doing what at the certain point — Terminal, editor, GitHub? Could we talk through the ‘ideal process’ of developing page one more time in class?**
-  - A: 
+  - A: There is no "ideal" process - everyone kind of comes up with a process and system that works for them. However, in this class we are sticking to this "unidirectional work flow" as shown in this video on [DWD: Web Development process with Git](https://youtu.be/L_r5ta5Kdjk). 
+  - Needs clarification: Did you add your SSH keys to Github? There's 3 steps: [1. Generating the SSH keys](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent), [2. Adding the SSH keys to Github](https://help.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account) and last, [3. Adding the remote URL of your github repo to your local repository](https://help.github.com/en/github/using-git/adding-a-remote)
 
 ##  Q: **Since I also take UX/UI class I was wondering how Sketch designers deal with CSS? Do they have to keep something related to it in mind while prototyping?**
-  - A: 
+  - A: There are many different philosophies on the coupling between design and development. In some ways, it can be good for design and development to be separate so that web designers can think up wonderful layouts, styles, and interactions without constraints and let their imaginations push forward aesthetic possibilities. On the other hand it is also really important to be able to realistically translate designs into a layout in development.  
 
 ## Q: **I've deleted so many versions of the READMe.md file and can't figure out how to push it into gitHub locally!!!! HALP!**
   - A: 
@@ -61,3 +62,18 @@
 
 ## Q: **I want to know more about how engineers' work flow about design the website, how do they deal with different components in the same layer?**
   - A: Need for clarification: If we're talking about how a *developer* would structure HTML to effectively apply CSS so that elements in the same block are placed according to a defined grid, this is one question. If we're talking about how a *designer* would handle components of a web *design* file this is another question. I think you're referring to the former question (how to effectively layout a page) ==> we will get to this, this week (week 2)!
+
+## A: Ahh, I have thousands of files in my git tracking for some reason, what is going on??? 
+
+It looks like you’ve created a git repository within your Users directory which you should not do! Basically what this means is that you’ve added ALL of your files from your entire machine into git tracking. 
+
+This is likely caused by doing “git init” in your terminal BEFORE you `cd` into the project directory like `first-website` . What you’re seeing is the entirety of your machine being tracked on git because of this.
+
+
+I would ask you do to the following:
+1. navigate to: /Users/joeyklee
+2. open your folder in the Finder
+3. make sure that you can see your Mac's hidden files https://ianlunn.co.uk/articles/quickly-showhide-hidden-files-mac-os-x-mavericks/  
+4. you’ll see a folder called “.git” - this is what is causing all of your issues. Likely you’ll have create a git repo out of your User’s directory ==> delete that folder. 
+
+Next time you do “git init” make sure you have changed directories to your project folder FIRST.
