@@ -1,22 +1,30 @@
 # Q&A: Questions from the homework
 
-## From Assignment #1
-* Q: **"I definitely generated ssh key but still had to use GitHub Desktop to push the changes to my existing repository. That makes me think I still don’t get the procedure ‘git add . — git commit  -m '  right. More precisely, I feel a little lost when I start thinking what is doing what at the certain point — Terminal, editor, GitHub? Could we talk through the ‘ideal process’ of developing page one more time in class?**
-	- A: 
-* Q: **Since I also take UX/UI class I was wondering how Sketch designers deal with CSS? Do they have to keep something related to it in mind while prototyping?**
-	- A: 
-* Q: **I've deleted so many versions of the READMe.md file and can't figure out how to push it into gitHub locally!!!! HALP!**
-	- A: 
-* Q: **I had a question about how to use offsets on the animations with grid elements. For example, if I made a class with an animation which changes position between time 0% and time 100%, I want to control the offset for the start of the animation with the ID property of the same DIV in the grid.**
-	- A:
-* Q: **Will localhost still be necessary if I already finished the development process? What will happen if I don't do localhost before I enter git command lines. Because I have to stop terminal or open a new ternimal window to enter git command lines.**
-	- A: 
-* Q: **I'd really like to go over the process for developing the website and SSH keys again. I struggled more with setting up the site than I did with creating the content. Also, how can I make the background color for my <ul> to encompass the bullet points.**
-	- A: 
-* Q: **I get the sense that there are lots of things to explore (especially in CSS) that I haven't even glanced at because I haven't thought of them as options. Are there any good resources anyone could recommend to challenge me to do things in HTML/CSS that would lead me figure it out on my own?**
-	- A: 
-* Q: How can we add images to a website directly from our computers/not using an image source link?
-	- A: It is important to think of web apps and web sites as self-contained entities. Once you deploy your project online, ONLY the things living within your project folder will be the things that are online. Therefore, in order to link to files or images in a web project, those files need to be WITHIN your project folder. Ideally in a folder called `assets` or `images`. If you want to add an image or asset to your project, you can use a *relative* path URL to that file from your `index.html`. This means that if your project directory looks like this:
+# From Assignment #1
+
+## Q: **"I definitely generated ssh key but still had to use GitHub Desktop to push the changes to my existing repository. That makes me think I still don’t get the procedure ‘git add . — git commit  -m '  right. More precisely, I feel a little lost when I start thinking what is doing what at the certain point — Terminal, editor, GitHub? Could we talk through the ‘ideal process’ of developing page one more time in class?**
+  - A: 
+
+##  Q: **Since I also take UX/UI class I was wondering how Sketch designers deal with CSS? Do they have to keep something related to it in mind while prototyping?**
+  - A: 
+
+## Q: **I've deleted so many versions of the READMe.md file and can't figure out how to push it into gitHub locally!!!! HALP!**
+  - A: 
+
+## Q: **I had a question about how to use offsets on the animations with grid elements. For example, if I made a class with an animation which changes position between time 0% and time 100%, I want to control the offset for the start of the animation with the ID property of the same DIV in the grid.**
+  - A:
+
+## Q: **Will localhost still be necessary if I already finished the development process? What will happen if I don't do localhost before I enter git command lines. Because I have to stop terminal or open a new ternimal window to enter git command lines.**
+  - A: 
+
+## Q: **I'd really like to go over the process for developing the website and SSH keys again. I struggled more with setting up the site than I did with creating the content. Also, how can I make the background color for my <ul> to encompass the bullet points.**
+  - A: 
+
+## Q: **I get the sense that there are lots of things to explore (especially in CSS) that I haven't even glanced at because I haven't thought of them as options. Are there any good resources anyone could recommend to challenge me to do things in HTML/CSS that would lead me figure it out on my own?**
+  - A: 
+  
+## Q: How can we add images to a website directly from our computers/not using an image source link?
+  - A: It is important to think of web apps and web sites as self-contained entities. Once you deploy your project online, ONLY the things living within your project folder will be the things that are online. Therefore, in order to link to files or images in a web project, those files need to be WITHIN your project folder. Ideally in a folder called `assets` or `images`. If you want to add an image or asset to your project, you can use a *relative* path URL to that file from your `index.html`. This means that if your project directory looks like this:
       
 ```txt
  /myCoolProject
@@ -37,14 +45,19 @@
        t-rex.png
  ```
 - Then in your `index.html` your `img` tag will look like: `<img src="./assets/images/t-rex.png"/>`
-* Q: **What is the difference between a CSS id and class?**
-	- A: The difference between CSS `id` and `class` are their level of **specificity**. You can think if and `id` as being unique -- there should only be ONE unique `id` per page (e.g app, login-button). Ids are unique identifiers and therefore, you only want to apply them to items on the page if they require unique attention. CSS `class` is a more general way of classifying and grouping elements. Let's say you have a web page with 2 lists. On one list you have a list of dinosaurs and on another list you have a list of doughnut flavors. Let's also say you want all of the `font-size`, `color`, and `line-height` for BOTH lists to be the same BUT you want the `background-color` to be different between the two lists. You *could* write the same CSS rules for BOTH lists over and over again, but this is unnecessary if you "class" them in a useful way. You could apply `<ul class="cool-list bg-green"></ul>` for the dinosaur list and `<ul class="cool-list bg-pink"></ul>` for the doughnut flavor list. The classname `cool-list` would be used to define the styles for `font-size`, `color`, and `line-height` and the `bg-pink` and `bg-green` would be separately used to ONLY define `background-color` style. This allows you to selectively apply CSS in generic and flexible ways. What is tricky is there are are no hard and fast rules about this, so following conventions like the [BEM](http://getbem.com/introduction/) convention for CSS can help you structure your thoughts.
+
+## Q: **What is the difference between a CSS id and class?**
+  - A: The difference between CSS `id` and `class` are their level of **specificity**. You can think if and `id` as being unique -- there should only be ONE unique `id` per page (e.g app, login-button). Ids are unique identifiers and therefore, you only want to apply them to items on the page if they require unique attention. CSS `class` is a more general way of classifying and grouping elements. Let's say you have a web page with 2 lists. On one list you have a list of dinosaurs and on another list you have a list of doughnut flavors. Let's also say you want all of the `font-size`, `color`, and `line-height` for BOTH lists to be the same BUT you want the `background-color` to be different between the two lists. You *could* write the same CSS rules for BOTH lists over and over again, but this is unnecessary if you "class" them in a useful way. You could apply `<ul class="cool-list bg-green"></ul>` for the dinosaur list and `<ul class="cool-list bg-pink"></ul>` for the doughnut flavor list. The classname `cool-list` would be used to define the styles for `font-size`, `color`, and `line-height` and the `bg-pink` and `bg-green` would be separately used to ONLY define `background-color` style. This allows you to selectively apply CSS in generic and flexible ways. What is tricky is there are are no hard and fast rules about this, so following conventions like the [BEM](http://getbem.com/introduction/) convention for CSS can help you structure your thoughts.
         - A: See: [The difference between CSS id and class](https://css-tricks.com/the-difference-between-id-and-class/)
-* Q: **On the second page of my A1 website there is an empty box at the bottom with a red border. I know it has something to do with CSS styling, but why is it there?"**
-	- A: 
-* Q: **Why when I add sound successfully in the local host, but not playing the sound in glitch?**
-	- A: This has to do with your file path to your `.mp3` file. Looking at your project -- https://henrywang95-dwd.glitch.me/Assignment1/loading.mp3 -- in your `index.html` file you'll want to change the file path to your audio mp3 from `/loading.mp3` to `./loading.mp3`. The reason for this is that your `baseURL` for your glitch project is pointing to `https://henrywang95-dwd.glitch.me`. If you do not put the dot `.` before the slash `/` in your file path, your file won't point to the correct place relative to the directory that the file is in.
-* Q: **After clicking an answer, the next question appears in the middle of the screen. I could do this by adding `<a name="question3"></a><br /><br /><br /><br /><br />` before the actual question in order to place it in the middle. Although this worked, I wonder if there is a better way to make the question(anchor) appear in the middle.**
-	- A: 
-* Q: **I want to know more about how engineers' work flow about design the website, how do they deal with different components in the same layer?**
-	- A: Need for clarification: If we're talking about how a *developer* would structure HTML to effectively apply CSS so that elements in the same block are placed according to a defined grid, this is one question. If we're talking about how a *designer* would handle components of a web *design* file this is another question. I think you're referring to the former question (how to effectively layout a page) ==> we will get to this, this week (week 2)!
+
+## Q: **On the second page of my A1 website there is an empty box at the bottom with a red border. I know it has something to do with CSS styling, but why is it there?"**
+  - A: 
+
+## Q: **Why when I add sound successfully in the local host, but not playing the sound in glitch?**
+  - A: This has to do with your file path to your `.mp3` file. Looking at your project -- https://henrywang95-dwd.glitch.me/Assignment1/loading.mp3 -- in your `index.html` file you'll want to change the file path to your audio mp3 from `/loading.mp3` to `./loading.mp3`. The reason for this is that your `baseURL` for your glitch project is pointing to `https://henrywang95-dwd.glitch.me`. If you do not put the dot `.` before the slash `/` in your file path, your file won't point to the correct place relative to the directory that the file is in.
+
+## Q: **After clicking an answer, the next question appears in the middle of the screen. I could do this by adding `<a name="question3"></a><br /><br /><br /><br /><br />` before the actual question in order to place it in the middle. Although this worked, I wonder if there is a better way to make the question(anchor) appear in the middle.**
+  - A: 
+
+## Q: **I want to know more about how engineers' work flow about design the website, how do they deal with different components in the same layer?**
+  - A: Need for clarification: If we're talking about how a *developer* would structure HTML to effectively apply CSS so that elements in the same block are placed according to a defined grid, this is one question. If we're talking about how a *designer* would handle components of a web *design* file this is another question. I think you're referring to the former question (how to effectively layout a page) ==> we will get to this, this week (week 2)!
