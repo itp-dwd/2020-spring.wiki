@@ -16,8 +16,13 @@
   - Needs clarification: Are we talking about an element in CSS grid (i.e. the layout functionality) or your self-defined grid? 
   - You should only have ONE unique ID per page. If you have multiple elements with the same ID, then the element that was last named with that ID will be the one selected. 
 
-## Q: **Will localhost still be necessary if I already finished the development process? What will happen if I don't do localhost before I enter git command lines. Because I have to stop terminal or open a new ternimal window to enter git command lines.**
-  - A: 
+## Q: **Will localhost still be necessary if I already finished the development process? What will happen if I don't do localhost before I enter git command lines. Because I have to stop terminal or open a new terminal window to enter git command lines.**
+  - A: Let's separate our processes here:
+  
+  | process | how | what it does | what you can do |
+  | :---    | ---  | ---  | --- |
+  | local web server    | terminal window #1: `python -m SimpleHTTPServer`  | creates a local web server to emulate what it would be like for a web server to serve up your files   | You can develop locally and see you changes at: `localhost:8000` |
+  | version control with git   |  terminal window #2: `git add .`, `git commit -m "updates file"`  | tracks files in a version control system specific to your project. Every single new project you make will be a seperate git repository  | use git as a way to version control your projects and aids in devOps processes like deployments to servers etc. |
 
 ## Q: **I'd really like to go over the process for developing the website and SSH keys again. I struggled more with setting up the site than I did with creating the content. Also, how can I make the background color for my <ul> to encompass the bullet points.**
   - A: 
