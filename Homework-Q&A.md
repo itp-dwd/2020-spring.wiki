@@ -149,6 +149,23 @@ you'll need to create a file in the same folder called `about.html`. When you cl
 
 One important thing to keep in mind is that you'll need to include any CSS/JS/images/etc. you need in `about.html`!
 
+## Q: **How do I position stuff on the screen without using exact pixel measurements?**
+- A: Because digital screens come in many different sizes, often positioning is done using percentages or `vh`/`vw`, or elements are responsive using [flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) or [grid](https://css-tricks.com/snippets/css/a-guide-to-flexbox/). We'll talk more about this in week 2. 
+
+## Q: **Why are we using git from the command line and setting up ssh keys when we can use GitHub Desktop?**
+- A: For a few reasons.
+  1. In practice, `git` is most commonly used from the command line.
+  2. GitHub is *one* place to host code. There are other sites, like GitLab and BitBucket, that don't have a tool like GitHub Desktop.
+  3. When you're trying to figure out how to do something with git (e.g. how do I delete a commit?), if you search on the Internet, you will get back command line results.
+  4. It will help you understand git better. You will be powerful!
+
+## Q: **I think I really messed up my git history. How do I start over?**
+- A: In your project folder, there's a hidden folder called `.git`, which contains all of your git history (the commits, branches, etc.). You can delete it, and your project will no longer be tracked by git, unless you run `git init` again. You can delete this folder by doing the following:
+1. Navigate to your project folder in the Terminal.
+2. Run `open .`, which opens the folder in Finder.
+3. We need to reveal hidden folders, which you can do by hitting `Command` + `Shift` + `.`. A grayed-out folder called `.git` should appear.
+4. Drag this to your Trash.
+**NOTE**: It is possible to delete this folder from the Terminal; however, it's a very dangerous command that we are not yet ready to learn. If you know what this command is, be extremely careful!!
 
 
 
