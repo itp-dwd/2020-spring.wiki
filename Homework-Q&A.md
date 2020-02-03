@@ -167,5 +167,14 @@ One important thing to keep in mind is that you'll need to include any CSS/JS/im
 4. Drag this to your Trash.
 **NOTE**: It is possible to delete this folder from the Terminal; however, it's a very dangerous command that we are not yet ready to learn. If you know what this command is, be extremely careful!!
 
+## Q: **I'm really having a hard time with git. Help?**
+- A: There's a Coding Train Series called [Git For Poets](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV). Watch it! Also, IMO, git is the hardest tool we'll use in this class. Also, with git you can usually undo anything.
+
+## Q: **I want to do ___. Do I need to use JavaScript? How do I know if I need to use JavaScript?**
+- A: There's no hard and fast rule here. There are some things you can do either in CSS or JS. If you need to change the DOM (the HTML), you will need JS. If you want to do something based on events not covered in CSS pseudo-classes, you'll need JS. If you want to use any browser API (Canvas, Web Audio, File, Geolocation, Acceleration), you need JS.
+
+## Q: **I struggled this week with the design? How do I work on this?**
+-A: Week 2, we'll talk about design process. 
+
 
 
