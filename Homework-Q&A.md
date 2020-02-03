@@ -1,6 +1,6 @@
 # Q&A: Questions from the homework
 
-# From Assignment #1
+# From Assignment #1, Section 1
 
 ## Q: **"I definitely generated ssh key but still had to use GitHub Desktop to push the changes to my existing repository. That makes me think I still don’t get the procedure ‘git add . — git commit  -m '  right. More precisely, I feel a little lost when I start thinking what is doing what at the certain point — Terminal, editor, GitHub? Could we talk through the ‘ideal process’ of developing page one more time in class?**
   - A: There is no "ideal" process - everyone kind of comes up with a process and system that works for them. However, in this class we are sticking to this "unidirectional work flow" as shown in this video on [DWD: Web Development process with Git](https://youtu.be/L_r5ta5Kdjk). 
@@ -117,3 +117,38 @@ I would ask you do to the following:
 4. you’ll see a folder called “.git” - this is what is causing all of your issues. Likely you’ll have create a git repo out of your User’s directory ==> delete that folder. 
 
 Next time you do “git init” make sure you have changed directories to your project folder FIRST.
+
+# From Assignment #1, Section 2
+
+## Q: **How do you implement animation with just HTML and CSS, no JS?**
+- A: Using [CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)! They are a type of keyframe animation—you define the state at a few different points, and then define an action to trigger that animation. CSS has [pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes) that are often used to trigger animations, e.g. start an animation when you hover over an element.
+
+## Q: **How do you create multiple pages on a website and link to them? I'm stuck on one page.**
+- A: By creating multiple HTML files, and then using `<a>` tags to link to them. For example, say you have an `index.html` that looks like this:
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>My Homepage</title>
+</head>
+<body>
+  <h1>Welcome to my site</h1>
+  <a href="about.html">About</a>
+</body>
+</html>
+```
+
+which renders to
+
+<img width="543" alt="Screen Shot 2020-02-03 at 11 33 16 AM" src="https://user-images.githubusercontent.com/6063380/73671488-06f61880-4679-11ea-8ff0-6c2a1fcff02d.png">
+
+you'll need to create a file in the same folder called `about.html`. When you click on the link "About" on `index.html`, you'll notice that the url changes to http://localhost:8000/about.html.
+
+One important thing to keep in mind is that you'll need to include any CSS/JS/images/etc. you need in `about.html`!
+
+
+
+
