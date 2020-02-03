@@ -14,10 +14,12 @@
 * Q: I'd really like to go over the process for developing the website and SSH keys again. I struggled more with setting up the site than I did with creating the content. Also, how can I make the background color for my <ul> to encompass the bullet points.
 	- A: 
 * Q: I get the sense that there are lots of things to explore (especially in CSS) that I haven't even glanced at because I haven't thought of them as options. Are there any good resources anyone could recommend to challenge me to do things in HTML/CSS that would lead me figure it out on my own? 
+        - A:
 * "How can we add images to a website directly from our computers/not using an image source link?
-	- A: 
+        - A: 
 * Q: What is the difference between a CSS id and class?
-	- A: 
+	- A: The difference between CSS `id` and `class` are their level of **specificity**. You can think if and `id` as being unique -- there should only be ONE unique `id` per page (e.g app, login-button). Ids are unique identifiers and therefore, you only want to apply them to items on the page if they require unique attention. CSS `class` is a more general way of classifying and grouping elements. Let's say you have a web page with 2 lists. On one list you have a list of dinosaurs and on another list you have a list of doughnut flavors. Let's also say you want all of the `font-size`, `color`, and `line-height` for BOTH lists to be the same BUT you want the `background-color` to be different between the two lists. You *could* write the same CSS rules for BOTH lists over and over again, but this is unnecessary if you "class" them in a useful way. You could apply `<ul class="cool-list bg-green"></ul>` for the dinosaur list and `<ul class="cool-list bg-pink"></ul>` for the doughnut flavor list. The classname `cool-list` would be used to define the styles for `font-size`, `color`, and `line-height` and the `bg-pink` and `bg-green` would be separately used to ONLY define `background-color` style. This allows you to selectively apply CSS in generic and flexible ways. What is tricky is there are are no hard and fast rules about this, so following conventions like the [BEM](http://getbem.com/introduction/) convention for CSS can help you structure your thoughts.
+        - A: See: [The difference between CSS id and class](https://css-tricks.com/the-difference-between-id-and-class/)
 * Q: On the second page of my A1 website there is an empty box at the bottom with a red border. I know it has something to do with CSS styling, but why is it there?"
 	- A: 
 * Q: Why when I add sound successfully in the local host, but not playing the sound in glitch?
