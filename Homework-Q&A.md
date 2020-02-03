@@ -53,7 +53,12 @@ Notice how the unordered list becomes the **parent** of the list items and there
 
 
 ## Q: **I get the sense that there are lots of things to explore (especially in CSS) that I haven't even glanced at because I haven't thought of them as options. Are there any good resources anyone could recommend to challenge me to do things in HTML/CSS that would lead me figure it out on my own?**
-  - A: 
+  - A: Oh yes! There are tons of resources:
+  - The best CSS course I ever took was: https://www.udemy.com/course/advanced-css-and-sass/ ==> This is the most comprehensive foundational course on layouts and CSS best practices I know of. 
+  - Games can be fun:
+    - Flexbox froggy: https://flexboxfroggy.com/ 
+    - CSS Diner: https://flukeout.github.io/ 
+  - On a more self-directed note, the best learning experience for me is to take a website: e.g. The New York Times or Are.na homepage and try to recreate it on your own. Going through the process of reverse engineering other sites is the best way to start identifyign all the nitty gritty details that make sites look and feel the way that they do. It will also give you clues into the ways that other designers and developers structure their thinking and designs!
   
 ## Q: How can we add images to a website directly from our computers/not using an image source link?
   - A: It is important to think of web apps and web sites as self-contained entities. Once you deploy your project online, ONLY the things living within your project folder will be the things that are online. Therefore, in order to link to files or images in a web project, those files need to be WITHIN your project folder. Ideally in a folder called `assets` or `images`. If you want to add an image or asset to your project, you can use a *relative* path URL to that file from your `index.html`. This means that if your project directory looks like this:
