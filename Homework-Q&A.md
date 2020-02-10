@@ -176,6 +176,155 @@ One important thing to keep in mind is that you'll need to include any CSS/JS/im
 ## Q: **I struggled this week with the design? How do I work on this?**
 -A: Week 2, we'll talk about design process. 
 
+***
+***
+***
+
+# From Assignment #2, Section 1
+
+## How can I add a border to just one side of a box in CSS?
+
+HTML:
+
+```html
+<div class="box box--border-left"> Hello there lovely person</div>
+```
+
+CSS:
+```css
+.box{
+	width:auto;
+	height: 2rem;
+}
+
+.box--border-right{
+	border-left: 1px solid black;
+	border-right: none;
+	border-top: none;
+	border-bottom: none;
+}
+```
+
+## Is it better to use the script inside html or in a separate file? What's the difference? Thanks!
+
+Best practice is to use define your JS in a separate `.js` file. Writing in the `<script>` tags is helpful for quick prototypes or purposefully for keeping all your code in one place. 
+
+You almost always will want to separate the files out for better maintenance and code separation. 
+
+## I am still unable to push the code into Github. If you get some time, can you please help me? "Can we go over responsive layouts and @media again?
+
+Let's do this during office hours please. If you cannot make the allotted times, please book a separate time via email. Thank you! 
+
+## I think I'm still unsure how to actually translate the grid of a visual design to HTML/CSS... How do you remove a white border around div elements?"
+
+By default, elements will not have a border. Quite likely you've defined somewhere in your CSS a definition for white border. 
+
+## Are there any best practices to customise Visual studio code editor, so that the syntax was more visible? I have it all highlighted but somehow my eyes are getting really tired. 
+
+You can customize the colors that you want for you code editor. 
+
+Go to:
+
+1. File -> Preferences -> Colour Theme
+
+You can see additional notes here: https://medium.com/datadriveninvestor/making-your-code-editor-feel-like-home-customizing-vs-code-b858d4938cb
+
+
+## And also is there anything like 'tidy code' command in p5 web editor? To make the messy code neater instantly. 
+
+Yes! This is also a great practice for keeping your code tidy and readable. 
+
+To do this in VS Code:
+
+1. press: `shift` + `cmd` + `p` to open up your "command palette". 
+2. type: `format document`
+3. press: enter
+4. you can select how you'd like to format your code.
+
+If this does not work you may need to install a code formatter in VS code which you can do by going to the "extensions" and installing a code formatter extension. Common code formatters are: "Prettier"
+
+## I had an easier time setting this up this time around but I still got really confused after I created my git repo from my terminal and it wouldn't show up on Github. Could we perhaps go over it again? 
+
+Your error has to do with the fact that you’ve not set a “remote” url for your repository on Github. 
+
+With git projects, you create a local git project and you still need to create a New Repo on Github the website. Then you connect your local GitHub repo to the remote repository. 
+
+See: https://www.toolsqa.com/git/local-repository-remote-repository/ 
+
+
+
+## Also starting the layout got confusing as well and I was wondering if we could go over that again as well.
+
+The first place to start is to break down the smallest elements or units in your layout. The columns are a great place to start. Can you identify 3 columns? 4 columns? 8 columns? Reverse engineering a layout is about finding the patterns in someone else's design and starting to articulate them. 
+
+It is helpful in this case to also start with Typography as well. What are the font sizes you're seeing? Can you start to see where the type breaks onto another line? Could those be hints to where your columns and rows start and begin?
+
+It takes time to start to develop and eye for this, but it all comes down to practice!
+
+## what are best practices for nesting divs?
+
+There are no hard and fast rules. However you can think of everything as parent-children and sibling-sibling relationships. 
+
+If you are showcasing a list of elements, then probably using a `<ul>` or `<ol>` with nested `<li>` elements makes sense. 
+
+If you have three featured images you want to highlight in your `<header>` you can think about including a parent `<div>` with three children `<img>` divs to contain them as a cohesive unit. 
+
+It all depends on your content structure. The more you examine other people's HTML code, explore CSS libraries like [Bootstrap](https://getbootstrap.com/) or [Materialize](https://materializecss.com/) or [Tachyons](https://tachyons.io/components/), you'll start to see some patterns emerging!
+
+## I have so many! Why do my js functions work in the index.html and not the main.js document? Also, how can I get my header texts to be responsive without compromising the aesthetic?
+
+You have to make sure your `main.js` file is linked in your `index.html`. If it is not included as a script, then it will not run. 
+
+e.g.
+
+HTML: `index.html`
+```html
+<body>
+  <script src="main.js"></script>
+</body>
+```
+
+JS: `main.js`
+```js
+console.log("hello");
+
+```
+
+## Are there faster ways to adjusts CSS code?
+
+The "easiest" way is to use the devTools for the most responsive feedback. However, you still need to adjust the code in your CSS files. 
+
+It may seem tedious now, but you will get faster with practice! 
+
+## Is there a way to easily make text vertically align with the div it is in? I used "line-height" to do this but I want to know if there's a simpler way.
+
+There are a number of methods, however one way to do it would be to use a flex container on your text:
+
+HTML:
+```html
+<div class="poem">
+  <p class="poem__content">Roses are red, violets are blue</p>
+</div>
+```
+
+CSS:
+
+```css
+.poem{
+  height: 4rem;
+  border: 1px solid black;
+  display:flex;
+  justify-content:center; /*this will align your text vertically in the container*/
+}
+.poem__content{
+  font-size: 1rem;
+}
+```
+
+***
+***
+***
+
 # From Assignment #2, Section 2
 
 ## Q: **What is plagiarism in the context of writing code? Can I copy and paste code I found on the Internet?**
