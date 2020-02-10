@@ -176,5 +176,30 @@ One important thing to keep in mind is that you'll need to include any CSS/JS/im
 ## Q: **I struggled this week with the design? How do I work on this?**
 -A: Week 2, we'll talk about design process. 
 
+# From Assignment #2, Section 2
 
+## Q: **What is plagiarism in the context of writing code? Can I copy and paste code I found on the Internet?**
+- A: It is totally fine to copy and paste code into your projects, as long as you credit it. When you write code, you don't have to reinvent the wheel every time. In fact, putting together different pieces of code is a significant chunk of what we do when we write software. You don't need to fully understand every piece of code you use!
 
+## Q: **Do we need to create a repo for each assignment? How do I stay organized?**
+- A: Yes, you need to create a repo for each assignment. I recommend organizing yourself on your computer like this:
+```
+dwd/
+  A1/
+  A2/
+  A3/
+```
+Then, each assignment folder is a _separate git repository_, i.e. you run `git init` in each one separately. And each one is connected to a separate repo on GitHub.
+
+## Q: **These assignments are big and I'm confused about expectations!**
+- A: The assignments are really big! Our expectation is not for you to understand everything, or do everything perfectly. Each of these assignments _could_ be worked on for a while. It's more important to us that you try, that you document the things that you struggled with, and that you understand the bigger pieces involved, such as the workflow from local -> github -> glitch. Focus on getting _something_ working rather than making sure you've done all of the pieces of the assignment. 
+
+## Q: **Let's talk more about layout.**
+- A: I will talk about this in class! Here are some flexbox resources:
+- One important thing: Flexbox is for TWO DIMENSIONS. It can be used for 3D/Grid layouts, but it's harder.
+- [Flexbox tutorial](https://internetingishard.com/html-and-css/flexbox/)
+- [Flexbox Froggy](https://flexboxfroggy.com/)
+
+## Q: **Let's talk about @media tags.**
+- A: Sure. Here are some resources too:
+- [Responsive Design](https://internetingishard.com/html-and-css/responsive-design/)
