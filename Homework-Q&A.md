@@ -342,6 +342,7 @@ Then, each assignment folder is a _separate git repository_, i.e. you run `git i
 
 ## Q: **These assignments are big and I'm confused about expectations!**
 - A: The assignments are really big! Our expectation is not for you to understand everything, or do everything perfectly. Each of these assignments _could_ be worked on for a while. It's more important to us that you try, that you document the things that you struggled with, and that you understand the bigger pieces involved, such as the workflow from local -> github -> glitch. Focus on getting _something_ working rather than making sure you've done all of the pieces of the assignment. 
+- See also [Time Commitment and Outcomes](https://github.com/itp-dwd/2020-spring/issues/71)
 
 ## Q: **Let's talk more about layout.**
 - A: I will talk about this in class! Here are some flexbox resources:
