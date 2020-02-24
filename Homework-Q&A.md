@@ -541,5 +541,8 @@ If you notice that git is tracking a lot of files you don't mean to, then you li
 ## Q: How do you use `debug` breakpoints?
 - A: Here's a [tutorial](https://developers.google.com/web/tools/chrome-devtools/javascript) about using the Chrome Developer Tools to debug JS. The process is very similar in Firefox.
 
+## Q: I'm having a hard time reading API documentation. How do I get better at this?
+- A: For me, the best tools are (1) `console.log`, (2) `debug`/breakpoints, (3) [Postman](https://www.postman.com/), (4) time/experience, and (5) trial and error. The documentation is never perfect and makes a lot of assumptions, and I find the best thing to do is to just debug everything until you get what you want. 
+
 ## Q: How to properly setup API keys/OAuth?
 - A: To protect your API keys, you'll need to make API requests from Node. We'll talk about how to do this in Week 4. You'll store your keys in a JSON file, and then not commit that file to git by using a `.gitignore` file.
