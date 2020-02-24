@@ -540,6 +540,7 @@ If you notice that git is tracking a lot of files you don't mean to, then you li
 
 ## Q: How do you use `debug` breakpoints?
 - A: Here's a [tutorial](https://developers.google.com/web/tools/chrome-devtools/javascript) about using the Chrome Developer Tools to debug JS. The process is very similar in Firefox.
+There's also a [Dev Tools guide](https://github.com/itp-dwd/2020-spring/blob/master/guides/dev-tools.md) in the class curriculum!
 
 ## Q: I'm having a hard time reading API documentation. How do I get better at this?
 - A: For me, the best tools are (1) `console.log`, (2) `debug`/breakpoints, (3) [Postman](https://www.postman.com/), (4) time/experience, and (5) trial and error. The documentation is never perfect and makes a lot of assumptions, and I find the best thing to do is to just debug everything until you get what you want. 
