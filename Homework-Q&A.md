@@ -353,3 +353,182 @@ Then, each assignment folder is a _separate git repository_, i.e. you run `git i
 ## Q: **Let's talk about @media tags.**
 - A: Sure. Here are some resources too:
 - [Responsive Design](https://internetingishard.com/html-and-css/responsive-design/)
+
+***
+***
+***
+
+# From Assignment #3, Section 1
+
+## Q: How to add the degree symbol (°) to the weather temperature?
+- A: You can either:
+  * Use the HTML entity:
+    ```html
+    &#176;
+    ```
+  * OR just use the "emoji" character (however the HTML entity is recommended)
+    ```txt
+    °
+    ```
+## Q: Working with font-size, re: responsive web apps.
+
+- A: Aside from the layout, adjusting font-size is probably the style that will require the most adjustment. The short answer here is that in your designs, you will define type hierarchies for your different screen sizes and adjust them all accordingly. 
+
+
+## Q: 1) I am a little confused using double quotes (")  vs single quotes (') vs. backticks (`) in code. Double quotes " " are more or less clear but I see people using the last two interchangeably. What's the best practice to use all of them? 
+
+- A: The best practice AFAIK:
+  - For normal **strings**:
+    - generally it is better to use double quotes "" since this is the way valid JSON is written
+    - single quotes work fine
+  - **Template Strings**:
+    - The backticks are used to create **template strings** which allow you to intermix javascript into a string e.g.:
+    ```js
+    const name = "joey"
+    const greeting = `hello, my name is ${name.toUpperCase()}`
+    console.log(greeting) // hello, my name is JOEY
+    ```
+  
+
+## Q: 2) A little bit of CSS — I've been told about the plugin Perfect pixel for Chrome, is it worth exploring (at least for this class)? 
+
+- A: Any tools you find are worth trying and exploring. Most of the time there are no hard and fast rules. If it helps you, then go for it. 
+
+## Q: "Is there a difference between the older way of declaring a function and declaring it as an arrow function, and could that be affecting the speed at which the function is called?
+
+- A: Yes, there is a difference between the old way of declaring a function and the new ES6 arrow function.   
+  - Flavio Copes the concept of scoping in arrow functions which is one of the main aspects: https://flaviocopes.com/javascript-arrow-functions/ 
+  - The speed should not be affected by the style of function declaration. Quite likely what you're experience is a network call (e.g. `fetch()`) request that is sending back a lot of data or the server you're requesting from is very slow or being bogged down by lots of requests. 
+
+
+## Q: How do you actively create CSS styles with JS? is it better to change a whole CSS class/id or should instead change the parameter with JS? 
+
+- A: I would use javascript to dynamically apply and remove css class definitions rather than affecting the style directly in the DOM element. This is where good BEM practices also come in handy.
+
+  in `index.html`
+  ```html
+  <style>
+  .header__cta{
+    width: 50%;
+    height: 4rem;
+  }
+  .header__cta--bg-blue{
+    background-color:blue;
+  }
+  .header__cta--bg-red{
+    background-color:red;
+  }
+
+  .header__cta--border-green{
+    border: 2px solid green;
+  }
+  </style>
+
+  <header class="header">
+    <h1 class="header__title">Hello World</h1>
+    <button class="header__cta header__cta--bg-blue">learn more</button>
+    <button class="header__cta header__cta--bg-red">get started</button>
+  </header> 
+
+  <script>
+    document.querySelectorAll(".header__cta").forEach(item => {
+      item.addEventListener('click', (event) => {
+          event.target.classList.add.('header__cta--border-green')        
+      })
+    })
+  </script>
+  ```
+
+## How can you save parts fo the JSON file in case you exceed the requests for the API? 
+
+- A: You have a few options:
+  - You save those requests to a file if you know you're going to want to have the results of many 
+  - You can use a **promise loop**: https://www.taniarascia.com/promise-all-with-async-await/ where you can loop through a bunch of promises
+  - Our this is where having your own server is helpful so that you can pass your client side requests through your own custom server to handle the bulk API requests. 
+
+## Q: Are most pages made of just one html page and everything is loaded on there? Much more, but to tired to ask right now. I'll write in the blog after some coffee (:
+
+- A: Single Page Web Applications will usually have 1 HTML file whereby JavaScript is used to update all the contents of the page - see: https://flaviocopes.com/single-page-application/. Single Page web applications using frameworks will handle client-side routing in different ways depending on the framework you're using. Hash Routing vs. History Routing are the two ways routing is handled which speak to the idea of different "pages" or locations on your site. 
+- A: it is perfectly fine to have multiple HTML pages e.g. `index.html`, `about.html`, `contact.html`, however you can start to run into maintenance issues if you copying code from one page to another. For smaller projects this is totally fine!
+
+## Q: "Can you style input boxes separately from input text? I ran into problems when trying to make a transparent input box with the text at full opacity.
+
+- A: see below:
+
+```html
+<style>
+  *{
+    box-sizing:border-box;
+  }
+ .form__input--text{
+  /* these affect the text in the input */
+  color: tomato;
+  font-size: 20px;
+  /* these affect the box itself */
+  border: 2px solid black;
+  box-shadow: 2px 2px 4px black;
+  background-color: white;
+}
+</style>
+
+<form>
+  <input class="form__input form__input--text" type="text" value="hello world">
+</form>
+```
+
+## Q: Sometimes the latency between a requesting information from an API and displaying the response is really high. What are some strategies to ensure that users won't think the website is broken if they don't see immediate feedback?"
+
+- A: You can use a loading wheel to indicate that something is loading: https://www.w3schools.com/howto/howto_css_loader.asp 
+- To implement this, you can think of the process like:
+  1. The user makes a network request ==> show the loading wheel
+  2. when the request is fulfilled ==> remove the loading wheel.
+
+## Q: I tried to use appendchild to add a img in one div, but some how I can't change the position of the new image, is there any way to adjust it?
+
+- A: Remember that `appendChild()` will place the child element in the order that it is received. You can define CSS classes for how your element should be styled, and when you create your element, you can add the css class to it.
+
+```html
+<style>
+.card{
+  display:flex;
+  flex-direction:row;
+}
+.card__img{
+  width: 50%;
+  height:auto;
+}
+</style>
+
+<ul class="cards">
+</ul>
+
+<script>
+// select the cards list
+const cards = document.querySelector('.cards');
+
+// create a new card
+const newCard = document.createElement("li")
+newCard.classList.add('card');
+
+// create an image
+const cardImg = document.createElement("img")
+cardImg.classList.add('card__img');
+cardImg.src = "https://dog.ceo/api/breeds/image/random" 
+// create some text
+const cardText = document.createElement("p")
+cardText.textContent = "Who's the dog that loves to plaaaaayyyyyyy";
+
+// append the items to the new card
+newCard.appendChild(cardImg, cardText)
+// append the card
+cards.appendChild(newCard);
+</script>
+
+```
+
+## Q: How to properly make the flexbox responsive to the page resize?
+
+- A: This has to do with your media query. Make sure:
+  1. your media queries either come AFTER you default style definition OR at the bottom of your CSS. 
+  2. Ensure that your screen size is actually able to go to the size definition you specified. Sometimes some browsers won't go smaller than ~500px. 
+  3. Ensure that your media query is valid. Test it in a controlled setting like a separate HTML file to see if you can get the behavior you want. 
