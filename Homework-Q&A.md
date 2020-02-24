@@ -358,7 +358,6 @@ Then, each assignment folder is a _separate git repository_, i.e. you run `git i
 ***
 ***
 
-<<<<<<< HEAD
 # From Assignment #3, Section 1
 
 ## Q: How to add the degree symbol (°) to the weather temperature?
@@ -533,7 +532,6 @@ cards.appendChild(newCard);
   1. your media queries either come AFTER you default style definition OR at the bottom of your CSS. 
   2. Ensure that your screen size is actually able to go to the size definition you specified. Sometimes some browsers won't go smaller than ~500px. 
   3. Ensure that your media query is valid. Test it in a controlled setting like a separate HTML file to see if you can get the behavior you want. 
-=======
 # From Assignment #3, Section 2
 
 ## Q: Just learned about VSCode deleting all of Simone's files and I'm scared of this happening. How can I prevent this?
@@ -545,4 +543,3 @@ If you notice that git is tracking a lot of files you don't mean to, then you li
 
 ## Q: How to properly setup API keys/OAuth?
 - A: To protect your API keys, you'll need to make API requests from Node. We'll talk about how to do this in Week 4. You'll store your keys in a JSON file, and then not commit that file to git by using a `.gitignore` file.
->>>>>>> c06e6e008737c592601b3de4ceb275dbb289d6b0
