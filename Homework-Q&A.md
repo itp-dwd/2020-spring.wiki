@@ -557,12 +557,19 @@ There's also a [Dev Tools guide](https://github.com/itp-dwd/2020-spring/blob/mas
 
 ## Q: About gits. Why there is a git:(master) line in the example screenshots, but I can't see it in my terminal window?
 
+* A: I use a program called "oh my zsh" to help make my terminal a bit more handy: https://ohmyz.sh/ 
+
 ## Q: How to put rainbows in terminal?
+
+* A: 
 
 ## Q: Does this service do the job of the postman? — https://www.codepunker.com/tools/http-requests
 
+* A: yes they do basically the same thing. I'd stick /w Postman if possible however. 
+
 ## Q: Is it a bad idea to change a username on GitHub, will it destroy some of my links, etc.?"
 
+* A: short answer, yes it has the potential to cause some headaches, but better to change earlier than later if you are thinking of changing usernames.
 
 ## Q: How do I use Postman? For what? How do I connect my front end with my server side? How does this whole process tie together? Could we do an overview of this week and last week put together? (APIs) Are there any other examples we could look like to understand?
 
