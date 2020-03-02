@@ -547,3 +547,48 @@ There's also a [Dev Tools guide](https://github.com/itp-dwd/2020-spring/blob/mas
 
 ## Q: How to properly setup API keys/OAuth?
 - A: To protect your API keys, you'll need to make API requests from Node. We'll talk about how to do this in Week 4. You'll store your keys in a JSON file, and then not commit that file to git by using a `.gitignore` file.
+
+***
+***
+***
+
+# From Assignment #4, section #1 (joey's section)
+
+
+## Q: About gits. Why there is a git:(master) line in the example screenshots, but I can't see it in my terminal window?
+
+## Q: How to put rainbows in terminal?
+
+## Q: Does this service do the job of the postman? — https://www.codepunker.com/tools/http-requests
+
+## Q: Is it a bad idea to change a username on GitHub, will it destroy some of my links, etc.?"
+
+
+## Q: How do I use Postman? For what? How do I connect my front end with my server side? How does this whole process tie together? Could we do an overview of this week and last week put together? (APIs) Are there any other examples we could look like to understand?
+
+
+## Q: When i pushed my project to glitch, glitch will not load the p5 canvas for the project. Wondering how can I fix this problem 
+
+
+
+## Q: Just a suggestion. It would be great if you could slow down and help us revise whatever we have done so far. 
+
+
+## Q: Can an API deal with other types of data formats other than json?
+
+
+## Q: Can we review how app.get formats our get requests?
+
+
+## Q: Even if I update my package.json file to recogninze that server.js is now in the server folder, it will not work. 
+
+
+## Q: Need some clarification on how to populate html with the things we're generating with node.
+
+
+## Q: In practical terms, at least in this example, what is the use of a PUT request in addition to a POST?
+
+## Q: Ok so now my data can be accessed...How can I keep my data in MY server on MY computer without having to upload it? How can I filter users, requests, etc beyond an access key?
+
+## Q: Still don't understande very well how to implement the authentication tokens into the requests. I know it has to do with the header but honestly I could no grasp in the time we had. I'm sure I'll have it down by next week.
+
