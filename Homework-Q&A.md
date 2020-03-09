@@ -599,3 +599,6 @@ There's also a [Dev Tools guide](https://github.com/itp-dwd/2020-spring/blob/mas
 
 ## Q: Still don't understande very well how to implement the authentication tokens into the requests. I know it has to do with the header but honestly I could no grasp in the time we had. I'm sure I'll have it down by next week.
 
+# From Assignment #3 and #4, Cassie's Section
+## Q: How do you keep secret variables (API Keys, MongoDB URL)?
+* A: Using a `.env` file and the npm library `dotenv`. On Glitch, you then add a `.env` file to your project.
