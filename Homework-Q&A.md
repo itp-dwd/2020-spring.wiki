@@ -602,3 +602,18 @@ There's also a [Dev Tools guide](https://github.com/itp-dwd/2020-spring/blob/mas
 # From Assignment #3 and #4, Cassie's Section
 ## Q: How do you keep secret variables (API Keys, MongoDB URL)?
 * A: Using a `.env` file and the npm library `dotenv`. On Glitch, you then add a `.env` file to your project.
+
+## Q: How can I assign database ids in alphabetical or chronological order?
+* A: IDs are not intended to be used that way. Instead, you add `createdAt` and `updatedAt` fields to your Document to generate a timestamp. You can let Mongoose add this automatically by adding `{timestamps: true}` to your Mongoose Schema (see [timestamps documentation](https://mongoosejs.com/docs/guide.html#timestamps)).
+
+## Q: What is `event.preventDefault()`?
+* A: For many events on HTML elements, there is a default behavior. For example, the default behavior when a users clicks on `<a href="https://neopets.com" onclick="handleClick(event)" target="_blank">Go to Neopets</a>` would be to open Neopets in a new tab. However, if you added an onclick handler to this element: 
+```js
+function handleClick(event) {
+   event.preventDefault();
+}
+```
+Then the tab would not open.
+
+## Q: I'm confused about the folder structure.
+* A: See [Boilerplate Express App Structure](https://github.com/itp-dwd/2020-spring/blob/master/guides/project-development-checklist.md#boilerplate-express-app-scaffold).
