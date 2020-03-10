@@ -10,5 +10,7 @@ A proposed structure for feedback can be as follows:
   * **why this matters**: 
 * **what happened**:(tentative) Students were asked to present final projects as X minute videos uploaded to Youtube/Vimeo that shows their process and how their project works.
   * **why this matters**: 
+* **what happened**: Crucial in-person office-hours and feedback have been dramatically reduced or canceled
+  * **why this matters**: Nothing can replace the person-to-person feedback for relationship building and working through difficult concepts. Especially during final project time, the students may feel they have been given less opportunities to interact with their instructors and other resident expertise. 
 
 ## Student feedback
