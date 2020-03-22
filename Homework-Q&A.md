@@ -558,6 +558,7 @@ There's also a [Dev Tools guide](https://github.com/itp-dwd/2020-spring/blob/mas
 ## Q: About gits. Why there is a git:(master) line in the example screenshots, but I can't see it in my terminal window?
 
 * A: I use a program called "oh my zsh" to help make my terminal a bit more handy: https://ohmyz.sh/ 
+* A: Additionally I use a program called iTerm2 that allows for more handy things like split terminal windows and saving workspaces.
 
 ## Q: How to put rainbows in terminal?
 
@@ -605,3 +606,43 @@ There's also a [Dev Tools guide](https://github.com/itp-dwd/2020-spring/blob/mas
 ## Q: Can we please review the formatting of GET requests?
 
 ## Q: Is there a template we can use for API documentation?
+
+
+# From Assignment #3 and #4, Cassie's Section
+## Q: How do you keep secret variables (API Keys, MongoDB URL)?
+* A: Using a `.env` file and the npm library `dotenv`. On Glitch, you then add a `.env` file to your project.
+
+## Q: How can I assign database ids in alphabetical or chronological order?
+* A: IDs are not intended to be used that way. Instead, you add `createdAt` and `updatedAt` fields to your Document to generate a timestamp. You can let Mongoose add this automatically by adding `{timestamps: true}` to your Mongoose Schema (see [timestamps documentation](https://mongoosejs.com/docs/guide.html#timestamps)).
+
+## Q: What is `event.preventDefault()`?
+* A: For many events on HTML elements, there is a default behavior. For example, the default behavior when a users clicks on `<a href="https://neopets.com" onclick="handleClick(event)" target="_blank">Go to Neopets</a>` would be to open Neopets in a new tab. However, if you added an onclick handler to this element: 
+```js
+function handleClick(event) {
+   event.preventDefault();
+}
+```
+Then the tab would not open.
+
+## Q: I'm confused about the folder structure.
+* A: See [Boilerplate Express App Structure](https://github.com/itp-dwd/2020-spring/blob/master/guides/project-development-checklist.md#boilerplate-express-app-scaffold).
+
+
+# From Assignment #5, section #1 (joey's section)
+
+## Q: I would also note, just in case, that not all of the files could be added to my GitHub repo (nodes_modules) and, for some reason, to glitch (package-lock.json). However, I didn't have a lot to actually deploy this week on glitch at all. "
+
+## Q: I am getting the same message "We're sorry, something went wrong! Please try again, or try refreshing the editor." From glitch in the past two weeks, wonder what would cause this and how I can fix it? Is it because Glitch prefers one web application and I have 5? 
+
+
+## Q: What is the difference between a project and a cluster in MongoDB?
+
+
+## Q: Mainly what other types of databases can we use, what it means to use a relational vs non relational. I also have a lot of questions about video-streaming and networked devices!
+
+## Q: Did our proposal need to be a github document? Hoping not, but happy to redo if necessary!
+
+## Q: I am still in two minds but I either would like to work on the weather API and rewrite the animation part myself or continue working on the Todo app and add more features like  option to add attachments and deadline. I will keep you posted once I start work on this.
+
+
+## Q: Can I choose between NeDB and Mongo for the Final Project? It's not clear.
